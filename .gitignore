@@ -1,0 +1,8 @@
+# Block everything except markdown and assets
+*
+!*/
+!*.md
+!*.png
+!*.jpg
+!*.pdf
+!.gitignore

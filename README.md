@@ -3,6 +3,16 @@
 Documentation, lab writeups, and notes from hands-on cybersecurity work.  
 No source code — markdown only.
 
+## Threat Intelligence Reference
+
+| Document | Description |
+|----------|-------------|
+| [Russia.md](Russia.md) | GRU / SVR / FSB threat actor matrix — APT28, APT29, Turla, naming conventions |
+| [DPRK.md](DPRK.md) | RGB / MSS threat actor matrix — Lazarus, Kimsuky, Andariel, Bluenoroff |
+| [Iran.md](Iran.md) | IRGC / MOIS threat actor matrix — MuddyWater, OilRig, Charming Kitten, Agrius |
+
+---
+
 ## Labs & Projects
 
 | Lab | Category | Status |

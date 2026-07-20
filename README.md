@@ -13,6 +13,14 @@ No source code — markdown only.
 
 ---
 
+## Certification Study Guides
+
+| Document | Description |
+|----------|-------------|
+| [FOR508_GCFA_Study_Guide.md](FOR508_GCFA_Study_Guide.md) | SANS FOR508 / GIAC GCFA study guide — memory forensics, timeline analysis, threat hunting, lateral movement |
+
+---
+
 ## Labs & Projects
 
 | Lab | Category | Status |

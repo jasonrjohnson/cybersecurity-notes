@@ -18,6 +18,7 @@ No source code — markdown only.
 | Document | Description |
 |----------|-------------|
 | [FOR508_GCFA_Study_Guide.md](FOR508_GCFA_Study_Guide.md) | SANS FOR508 / GIAC GCFA study guide — memory forensics, timeline analysis, threat hunting, lateral movement |
+| [FOR509_GCFR_Study_Guide.md](FOR509_GCFR_Study_Guide.md) | SANS FOR509 / GIAC GCFR study guide — AWS/Azure/M365/GCP forensics, cloud IR, identity abuse, BEC investigation |
 
 ---
 
